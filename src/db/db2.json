@@ -1,0 +1,70 @@
+{
+  "details": [
+    {
+      "id": "1",
+      "name": "Chaitanya Naidu",
+      "email": "chaitanya.naidu@example.com",
+      "password": "pass123"
+    },
+    {
+      "id": "2",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "password": "aarav@456"
+    },
+    {
+      "id": "3",
+      "name": "Meera Iyer",
+      "email": "meera.iyer@example.com",
+      "password": "meera!789"
+    },
+    {
+      "id": "4",
+      "name": "Rohan Patel",
+      "email": "rohan.patel@example.com",
+      "password": "rohan#321"
+    },
+    {
+      "id": "5",
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@example.com",
+      "password": "sneha@999"
+    },
+    {
+      "id": "6",
+      "name": "Aditya Verma",
+      "email": "aditya.verma@example.com",
+      "password": "aditya$555"
+    },
+    {
+      "id": "7",
+      "name": "Priya Das",
+      "email": "priya.das@example.com",
+      "password": "priya@777"
+    },
+    {
+      "id": "8",
+      "name": "Vikram Rao",
+      "email": "vikram.rao@example.com",
+      "password": "vikram$111"
+    },
+    {
+      "id": "9",
+      "name": "Neha Gupta",
+      "email": "neha.gupta@example.com",
+      "password": "neha@222"
+    },
+    {
+      "id": "10",
+      "name": "Arjun Nair",
+      "email": "arjun.nair@example.com",
+      "password": "arjun#333"
+    },
+    {
+      "id": "11",
+      "username": "Pavan kumar",
+      "email": "pavan@gmail.com",
+      "password": "pavan@123"
+    }
+  ]
+}
